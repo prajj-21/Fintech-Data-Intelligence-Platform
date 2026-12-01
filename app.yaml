@@ -1,0 +1,7 @@
+# Databricks Apps manifest. The app builds its own warehouse on first start (~15 s).
+command: ["streamlit", "run", "app/main.py"]
+env:
+  - name: FINTECH_DATA_DIR
+    value: "/tmp/fintech_data"
+  - name: STREAMLIT_BROWSER_GATHER_USAGE_STATS
+    value: "false"

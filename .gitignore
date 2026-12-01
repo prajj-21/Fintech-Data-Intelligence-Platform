@@ -1,0 +1,22 @@
+# generated data (rebuild with: python run_demo.py)
+data/raw/
+data/silver/
+data/warehouse/
+data/dbt_artifacts/
+dbt/target/
+dbt/logs/
+spark-warehouse/
+metastore_db/
+derby.log
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+dbt/.user.yml

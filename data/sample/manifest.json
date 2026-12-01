@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "start_date": "2026-01-01",
+  "as_of_date": "2026-02-21",
+  "row_counts": {
+    "transactions": 2006,
+    "customers": 400,
+    "merchants": 60,
+    "gateway_records": 2008,
+    "ledger_records": 1818,
+    "bank_settlements": 1814,
+    "refunds": 105,
+    "disputes": 20
+  },
+  "sha256": {
+    "customers.csv": "b7d43c2a68268e4b700e9ca7cfbbe8d2149aeae098d1c5d006123b24b8f0024a",
+    "merchants.csv": "390eb89a11dc18fca8666967aeb6594a20e3da98baa5c783d971727f5dc33736",
+    "transactions.csv": "8e8dcefb6f1a2f4a4dad11224b8582771004226cd87db3971f47b42c1940fb50",
+    "gateway_records.jsonl": "5bc2fee3cacc3cd26a64fc59209c6dc120dae0b17568ec45fa81e2d0a74426c5",
+    "ledger_records.csv": "25aa148b975030d8865d855912cacc0a0e05281ec708e01429f12af4ad196726",
+    "bank_settlements.csv": "df139ceb778047e38c4e4e8ec75ecf7cb827114d929850e8a303524af06a9d5a",
+    "refunds.csv": "143046092e18f7783b229bcf3e5b1f97a9cee0a63b4b986a4471b1c8640c18ec",
+    "disputes.json": "296a8ca6c707d2ee110acca628c7ff71a9a31534499acbc4394e8d348ecee6e2"
+  }
+}

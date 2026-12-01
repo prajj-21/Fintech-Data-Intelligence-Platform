@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: silver
+    description: Cleaned, standardised, de-duplicated records (built by the PySpark/pandas Silver engine).
+    tables:
+      - name: customers
+      - name: merchants
+      - name: transactions
+        columns:
+          - name: transaction_id
+            tests: [unique, not_null]
+      - name: gateway_records
+      - name: ledger_records
+      - name: bank_settlements
+      - name: refunds
+      - name: disputes
+      - name: fx_rates
+  - name: recon
+    description: Output of the deterministic reconciliation engine.
+    tables:
+      - name: reconciliation_results
+        columns:
+          - name: transaction_id
+            tests: [unique, not_null]
+  - name: analytics
+    tables:
+      - name: anomalies
+  - name: dq
+    tables:
+      - name: rule_results

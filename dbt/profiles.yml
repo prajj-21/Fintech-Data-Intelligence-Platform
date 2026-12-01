@@ -1,0 +1,8 @@
+fintech_intelligence:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('FINTECH_DUCKDB_PATH', '../data/warehouse/fintech.duckdb') }}"
+      schema: main
+      threads: 4

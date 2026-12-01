@@ -1,0 +1,5 @@
+# Extra libraries for the Databricks notebook. pandas, numpy, pyarrow and PySpark are
+# provided by the Databricks runtime and are intentionally NOT reinstalled here.
+Faker==30.8.2
+duckdb==1.1.3
+PyYAML>=6.0

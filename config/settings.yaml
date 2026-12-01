@@ -1,0 +1,87 @@
+# =====================================================================
+# FinTech Data Intelligence Platform - central configuration
+# Every threshold used by the pipeline lives here (no magic numbers).
+# =====================================================================
+project:
+  name: FinTech Data Intelligence Platform
+  rule_version: "1.0.0"
+
+paths:
+  # Overridden by env var FINTECH_DATA_DIR (used on Databricks / CI)
+  data_dir: data
+
+generation:
+  seed: 42
+  n_customers: 8000
+  n_merchants: 350
+  n_transactions: 50000
+  start_date: "2026-01-01"
+  days: 120
+  failure_rate: 0.085
+  refund_rate: 0.035
+  dispute_rate: 0.008
+  # Controlled data-quality / reconciliation issues (share of successful txns)
+  issues:
+    missing_in_gateway: 0.003
+    missing_in_ledger: 0.004
+    missing_in_bank: 0.006
+    amount_mismatch_ledger: 0.005
+    amount_mismatch_bank: 0.005
+    duplicate_gateway: 0.004
+    delayed_settlement: 0.02
+    invalid_status: 0.01         # share of all transactions
+    null_amount: 0.002           # share of all transactions
+    exact_duplicate_rows: 0.003  # ingestion replays, share of rows per file
+    null_attribute: 0.02         # optional attributes nulled
+  # Injected behavioural patterns for the anomaly detector
+  patterns:
+    high_value_txns: 40
+    repeated_bursts: 30
+    failed_payment_bursts: 25
+    abnormal_refund_customers: 20
+
+reconciliation:
+  match_key: transaction_id
+  amount_tolerance_abs: 0.01     # currency units
+  amount_tolerance_pct: 0.0      # e.g. 0.001 = 0.1%
+  require_currency_match: true
+  settlement_sla_days: 2
+  # Classification priority: first matching rule wins
+  priority:
+    - DUPLICATE
+    - MISSING_IN_GATEWAY
+    - MISSING_IN_LEDGER
+    - MISSING_IN_BANK
+    - AMOUNT_MISMATCH
+    - DELAYED_SETTLEMENT
+    - MATCHED
+  high_severity_usd: 500
+
+anomaly:
+  high_value_modified_z: 3.5
+  iqr_multiplier: 2.0
+  repeated_window_minutes: 15
+  repeated_min_count: 3
+  failed_window_hours: 24
+  failed_min_count: 4
+  refund_min_count: 3
+  refund_ratio_threshold: 0.5
+  settlement_delay_z: 4.0
+
+quality:
+  reconciliation_rate_target: 0.99
+  default_warn_threshold: 0.0
+
+fx_to_usd:
+  USD: 1.0
+  EUR: 1.08
+  GBP: 1.27
+  INR: 0.012
+  SGD: 0.74
+  AED: 0.2723
+
+status_map:
+  SUCCESS: [SUCCESS, SUCCEEDED, SUCCESSFUL, COMPLETED, APPROVED, CAPTURED, OK]
+  FAILED: [FAILED, FAIL, FAILURE, DECLINED, REJECTED, ERROR]
+  PENDING: [PENDING, PROCESSING, INITIATED]
+  REVERSED: [REVERSED, VOIDED, CANCELLED, CANCELED]

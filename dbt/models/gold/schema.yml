@@ -1,0 +1,49 @@
+version: 2
+
+models:
+  - name: gold_daily_transaction_summary
+    description: Daily transaction volume, value (USD) and outcome mix.
+    columns:
+      - name: txn_date
+        tests: [unique, not_null]
+      - name: success_rate
+        tests: [not_null]
+  - name: gold_payment_success_rate
+    description: Weekly success rate by payment method and channel.
+    columns:
+      - name: payment_method
+        tests:
+          - accepted_values:
+              values: ['CARD', 'UPI', 'WALLET', 'BANK_TRANSFER']
+  - name: gold_settlement_reconciliation
+    description: Daily reconciliation outcomes and value at risk.
+    columns:
+      - name: recon_status
+        tests:
+          - accepted_values:
+              values: ['MATCHED', 'AMOUNT_MISMATCH', 'MISSING_IN_GATEWAY', 'MISSING_IN_LEDGER', 'MISSING_IN_BANK', 'DUPLICATE', 'DELAYED_SETTLEMENT']
+  - name: gold_revenue_analysis
+    description: Monthly GMV, MDR revenue, processing cost and net revenue.
+    columns:
+      - name: gmv_usd
+        tests: [not_null]
+  - name: gold_refund_analysis
+    description: Monthly refunds by reason and status with share of GMV.
+  - name: gold_customer_transaction_summary
+    description: Customer 360 metrics.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+  - name: gold_exception_management
+    description: Prioritised reconciliation exception work queue.
+    columns:
+      - name: transaction_id
+        tests: [unique, not_null]
+      - name: severity
+        tests:
+          - accepted_values:
+              values: ['HIGH', 'MEDIUM', 'LOW']
+  - name: gold_settlement_performance
+    description: Weekly settlement SLA performance per bank.
+  - name: gold_kpi_overview
+    description: Single-row executive KPI snapshot.

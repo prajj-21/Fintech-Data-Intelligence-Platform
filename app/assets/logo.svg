@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+  <g transform="translate(2,6)">
+    <rect x="0" y="0" width="36" height="36" rx="8" fill="#0F766E"/>
+    <path d="M9 25 L9 12 M15 25 L15 16 M21 25 L21 9 M27 25 L27 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M7 29.5 H29" stroke="#9FE1D9" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="48" y="22" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">FinTech Data Intelligence</text>
+  <text x="48" y="39" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="11.5" fill="#8FA0B8">Reconciliation · risk · data quality</text>
+</svg>

@@ -1,0 +1,222 @@
+[
+ {
+  "dispute_id": "DP0000001",
+  "transaction_id": "TXN00000037",
+  "customer_id": "C000305",
+  "disputed_amount": 304.69,
+  "currency": "SGD",
+  "reason": "DUPLICATE_CHARGE",
+  "dispute_status": "WON",
+  "opened_at": "2026-01-11",
+  "resolved_at": "2026-01-27"
+ },
+ {
+  "dispute_id": "DP0000002",
+  "transaction_id": "TXN00000040",
+  "customer_id": "C000130",
+  "disputed_amount": 131.9,
+  "currency": "GBP",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "UNDER_REVIEW",
+  "opened_at": "2026-01-17",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000003",
+  "transaction_id": "TXN00000083",
+  "customer_id": "C000198",
+  "disputed_amount": 31.4,
+  "currency": "SGD",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "WON",
+  "opened_at": "2026-01-15",
+  "resolved_at": "2026-02-26"
+ },
+ {
+  "dispute_id": "DP0000004",
+  "transaction_id": "TXN00000290",
+  "customer_id": "C000325",
+  "disputed_amount": 15.89,
+  "currency": "SGD",
+  "reason": "ITEM_NOT_RECEIVED",
+  "dispute_status": "OPEN",
+  "opened_at": "2026-01-24",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000005",
+  "transaction_id": "TXN00000377",
+  "customer_id": "C000102",
+  "disputed_amount": 11.46,
+  "currency": "GBP",
+  "reason": "NOT_AS_DESCRIBED",
+  "dispute_status": "LOST",
+  "opened_at": "2026-01-22",
+  "resolved_at": "2026-01-31"
+ },
+ {
+  "dispute_id": "DP0000006",
+  "transaction_id": "TXN00000692",
+  "customer_id": "C000115",
+  "disputed_amount": 43752.75,
+  "currency": "INR",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "LOST",
+  "opened_at": "2026-02-02",
+  "resolved_at": "2026-02-24"
+ },
+ {
+  "dispute_id": "DP0000007",
+  "transaction_id": "TXN00000711",
+  "customer_id": "C000086",
+  "disputed_amount": 1622.59,
+  "currency": "INR",
+  "reason": "ITEM_NOT_RECEIVED",
+  "dispute_status": "OPEN",
+  "opened_at": "2026-02-12",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000008",
+  "transaction_id": "TXN00000849",
+  "customer_id": "C000067",
+  "disputed_amount": 104.17,
+  "currency": "USD",
+  "reason": "DUPLICATE_CHARGE",
+  "dispute_status": "WON",
+  "opened_at": "2026-01-27",
+  "resolved_at": "2026-02-14"
+ },
+ {
+  "dispute_id": "DP0000009",
+  "transaction_id": "TXN00000927",
+  "customer_id": "C000198",
+  "disputed_amount": 36.19,
+  "currency": "SGD",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "LOST",
+  "opened_at": "2026-01-18",
+  "resolved_at": "2026-02-16"
+ },
+ {
+  "dispute_id": "DP0000010",
+  "transaction_id": "TXN00000962",
+  "customer_id": "C000118",
+  "disputed_amount": 419.05,
+  "currency": "EUR",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "WON",
+  "opened_at": "2026-02-16",
+  "resolved_at": "2026-03-15"
+ },
+ {
+  "dispute_id": "DP0000011",
+  "transaction_id": "TXN00001116",
+  "customer_id": "C000398",
+  "disputed_amount": 19798.17,
+  "currency": "INR",
+  "reason": "SUBSCRIPTION_CANCELLED",
+  "dispute_status": "LOST",
+  "opened_at": "2026-01-26",
+  "resolved_at": "2026-03-06"
+ },
+ {
+  "dispute_id": "DP0000012",
+  "transaction_id": "TXN00001178",
+  "customer_id": "C000060",
+  "disputed_amount": 3643.39,
+  "currency": "INR",
+  "reason": "SUBSCRIPTION_CANCELLED",
+  "dispute_status": "WON",
+  "opened_at": "2026-02-24",
+  "resolved_at": "2026-03-19"
+ },
+ {
+  "dispute_id": "DP0000013",
+  "transaction_id": "TXN00001357",
+  "customer_id": "C000117",
+  "disputed_amount": 453.18,
+  "currency": "EUR",
+  "reason": "DUPLICATE_CHARGE",
+  "dispute_status": "OPEN",
+  "opened_at": "2026-02-11",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000014",
+  "transaction_id": "TXN00001428",
+  "customer_id": "C000261",
+  "disputed_amount": 7556.27,
+  "currency": "INR",
+  "reason": "SUBSCRIPTION_CANCELLED",
+  "dispute_status": "WON",
+  "opened_at": "2026-02-12",
+  "resolved_at": "2026-02-24"
+ },
+ {
+  "dispute_id": "DP0000015",
+  "transaction_id": "TXN00001528",
+  "customer_id": "C000085",
+  "disputed_amount": 7684.85,
+  "currency": "INR",
+  "reason": "NOT_AS_DESCRIBED",
+  "dispute_status": "WON",
+  "opened_at": "2026-02-09",
+  "resolved_at": "2026-02-21"
+ },
+ {
+  "dispute_id": "DP0000016",
+  "transaction_id": "TXN00001638",
+  "customer_id": "C000306",
+  "disputed_amount": 6.82,
+  "currency": "USD",
+  "reason": "DUPLICATE_CHARGE",
+  "dispute_status": "OPEN",
+  "opened_at": "2026-02-23",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000017",
+  "transaction_id": "TXN00001706",
+  "customer_id": "C000339",
+  "disputed_amount": 5301.37,
+  "currency": "INR",
+  "reason": "DUPLICATE_CHARGE",
+  "dispute_status": "LOST",
+  "opened_at": "2026-02-21",
+  "resolved_at": "2026-03-02"
+ },
+ {
+  "dispute_id": "DP0000018",
+  "transaction_id": "TXN00001920",
+  "customer_id": "C000281",
+  "disputed_amount": 6321.61,
+  "currency": "INR",
+  "reason": "NOT_AS_DESCRIBED",
+  "dispute_status": "WON",
+  "opened_at": "2026-03-07",
+  "resolved_at": "2026-03-13"
+ },
+ {
+  "dispute_id": "DP0000019",
+  "transaction_id": "TXN00001926",
+  "customer_id": "C000358",
+  "disputed_amount": 34.39,
+  "currency": "EUR",
+  "reason": "ITEM_NOT_RECEIVED",
+  "dispute_status": "UNDER_REVIEW",
+  "opened_at": "2026-01-31",
+  "resolved_at": null
+ },
+ {
+  "dispute_id": "DP0000020",
+  "transaction_id": "TXN00001927",
+  "customer_id": "C000191",
+  "disputed_amount": 39.82,
+  "currency": "AED",
+  "reason": "FRAUD_CLAIM",
+  "dispute_status": "UNDER_REVIEW",
+  "opened_at": "2026-02-07",
+  "resolved_at": null
+ }
+]

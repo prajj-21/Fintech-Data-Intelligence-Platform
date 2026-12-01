@@ -1,0 +1,14 @@
+name: fintech_intelligence
+version: "1.0.0"
+config-version: 2
+profile: fintech_intelligence
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets: ["target"]
+
+models:
+  fintech_intelligence:
+    gold:
+      +materialized: table
+      +schema: gold
