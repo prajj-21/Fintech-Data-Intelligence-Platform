@@ -47,8 +47,8 @@ Full generated report: [docs/BUSINESS_IMPACT_REPORT.md](docs/BUSINESS_IMPACT_REP
 ## Quick start (local)
 
 ```bash
-git clone https://github.com/<you>/fintech-data-intelligence-platform.git
-cd fintech-data-intelligence-platform
+git clone https://github.com/prajj-21/Fintech-Data-Intelligence-Platform.git
+cd Fintech-Data-Intelligence-Platform
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python run_demo.py                                    # builds everything, opens http://localhost:8501
