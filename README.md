@@ -10,7 +10,7 @@
 
 ▶️ **85-second walkthrough:** executive overview, reconciliation investigation, anomaly review, financial analytics and data quality checks. Data is synthetic, generated with known injected issues.
 
-PASTE_VIDEO_LINK_HERE
+https://github.com/user-attachments/assets/02e8441b-065b-4b98-a84d-134f36510ca4
 
 ## The problem
 
